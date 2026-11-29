@@ -9,6 +9,18 @@
     "geom:bbox":"35.33298,32.23419,35.33298,32.23419",
     "geom:latitude":32.23419,
     "geom:longitude":35.33298,
+    "gn:admin1_code":"WE",
+    "gn:asciiname":"Elon Moreh",
+    "gn:country_code":"PS",
+    "gn:dem":748,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12494107,
+    "gn:latitude":32.23419,
+    "gn:longitude":35.33298,
+    "gn:modification_date":"2022-09-20",
+    "gn:name":"Elon Moreh",
+    "gn:timezone":"Asia/Hebron",
     "iso:country":"PS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091913091 (Nablus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12494107: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12494107"
         }
     ],
     "mz:is_current":1,
@@ -69,7 +86,7 @@
         }
     ],
     "wof:id":9895053768,
-    "wof:lastmodified":1795735197,
+    "wof:lastmodified":1795933070,
     "wof:name":"Elon Moreh",
     "wof:parent_id":1091913091,
     "wof:placetype":"locality",

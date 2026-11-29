@@ -9,6 +9,19 @@
     "geom:bbox":"35.4473,31.87938,35.4473,31.87938",
     "geom:latitude":31.87938,
     "geom:longitude":35.4473,
+    "gn:admin1_code":"WE",
+    "gn:admin2_code":"7870653",
+    "gn:asciiname":"Ein Al Saltan",
+    "gn:country_code":"PS",
+    "gn:dem":-195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670383,
+    "gn:latitude":31.87938,
+    "gn:longitude":35.4473,
+    "gn:modification_date":"2017-09-05",
+    "gn:name":"Ein Al Saltan",
+    "gn:timezone":"Asia/Hebron",
     "iso:country":"PS",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091913007 (Jericho), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670383: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670383"
         }
     ],
     "mz:is_current":1,
@@ -69,7 +87,7 @@
         }
     ],
     "wof:id":9895053761,
-    "wof:lastmodified":1795735197,
+    "wof:lastmodified":1795933070,
     "wof:name":"Ein Al Saltan",
     "wof:parent_id":1091913007,
     "wof:placetype":"locality",

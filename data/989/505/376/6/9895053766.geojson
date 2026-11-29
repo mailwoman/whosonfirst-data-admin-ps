@@ -9,6 +9,18 @@
     "geom:bbox":"35.39327,31.59126,35.39327,31.59126",
     "geom:latitude":31.59126,
     "geom:longitude":35.39327,
+    "gn:admin1_code":"WE",
+    "gn:asciiname":"Metzoke dragot",
+    "gn:country_code":"PS",
+    "gn:dem":13,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11979659,
+    "gn:latitude":31.59126,
+    "gn:longitude":35.39327,
+    "gn:modification_date":"2018-12-03",
+    "gn:name":"Metzoke dragot",
+    "gn:timezone":"Asia/Hebron",
     "iso:country":"PS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091912933 (Bethlehem), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11979659: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11979659"
         }
     ],
     "mz:is_current":1,
@@ -69,7 +86,7 @@
         }
     ],
     "wof:id":9895053766,
-    "wof:lastmodified":1795735197,
+    "wof:lastmodified":1795933070,
     "wof:name":"Metzoke dragot",
     "wof:parent_id":1091912933,
     "wof:placetype":"locality",

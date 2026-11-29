@@ -9,7 +9,19 @@
     "geom:bbox":"35.01656,31.92892,35.01656,31.92892",
     "geom:latitude":31.92892,
     "geom:longitude":35.01656,
+    "gn:admin1_code":"WE",
+    "gn:asciiname":"Ganei Modi'in",
+    "gn:country_code":"PS",
+    "gn:dem":224,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12156577,
+    "gn:latitude":31.92892,
+    "gn:longitude":35.01656,
+    "gn:modification_date":"2020-04-23",
+    "gn:name":"Ganei Modi'in",
     "gn:population":2488,
+    "gn:timezone":"Asia/Hebron",
     "iso:country":"PS",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091913137 (Ramallah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12156577: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12156577"
         }
     ],
     "mz:is_current":1,
@@ -70,7 +87,7 @@
         }
     ],
     "wof:id":9895053767,
-    "wof:lastmodified":1795735197,
+    "wof:lastmodified":1795933070,
     "wof:name":"Ganei Modi'in",
     "wof:parent_id":1091913137,
     "wof:placetype":"locality",

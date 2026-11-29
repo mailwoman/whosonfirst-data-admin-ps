@@ -9,6 +9,19 @@
     "geom:bbox":"35.48196,32.37779,35.48196,32.37779",
     "geom:latitude":32.37779,
     "geom:longitude":35.48196,
+    "gn:admin1_code":"WE",
+    "gn:admin2_code":"7870648",
+    "gn:asciiname":"Khirbat Kardalah",
+    "gn:country_code":"PS",
+    "gn:dem":-9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":283107,
+    "gn:latitude":32.37779,
+    "gn:longitude":35.48196,
+    "gn:modification_date":"2017-09-05",
+    "gn:name":"Khirbat Kardalah",
+    "gn:timezone":"Asia/Hebron",
     "iso:country":"PS",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091913213 (Tubas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 283107: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/283107"
         }
     ],
     "mz:is_current":1,
@@ -69,7 +87,7 @@
         }
     ],
     "wof:id":9895053759,
-    "wof:lastmodified":1795735197,
+    "wof:lastmodified":1795933070,
     "wof:name":"Khirbat Kardalah",
     "wof:parent_id":1091913213,
     "wof:placetype":"locality",
