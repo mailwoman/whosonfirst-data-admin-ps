@@ -9,6 +9,19 @@
     "geom:bbox":"35.2238,32.22721,35.2238,32.22721",
     "geom:latitude":32.22721,
     "geom:longitude":35.2238,
+    "gn:admin1_code":"WE",
+    "gn:admin2_code":"7870555",
+    "gn:asciiname":"Rafida",
+    "gn:country_code":"PS",
+    "gn:dem":585,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670397,
+    "gn:latitude":32.22721,
+    "gn:longitude":35.2238,
+    "gn:modification_date":"2017-09-05",
+    "gn:name":"Rafida",
+    "gn:timezone":"Asia/Hebron",
     "iso:country":"PS",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091913091 (Nablus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670397: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670397"
         }
     ],
     "mz:is_current":1,
@@ -69,7 +87,7 @@
         }
     ],
     "wof:id":9895053762,
-    "wof:lastmodified":1795735197,
+    "wof:lastmodified":1795933070,
     "wof:name":"Rafida",
     "wof:parent_id":1091913091,
     "wof:placetype":"locality",
