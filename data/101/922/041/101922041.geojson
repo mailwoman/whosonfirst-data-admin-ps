@@ -15,6 +15,12 @@
     "lbl:longitude":35.207061,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names(id=101922041, name='Jericho', language='heb', privateuse='variant'): \"Jericho\"",
+            "property":"name:heb_x_variant"
+        }
+    ],
     "mps:latitude":31.863217,
     "mps:longitude":35.207061,
     "mz:hierarchy_label":1,
@@ -43,9 +49,6 @@
     ],
     "name:heb_x_preferred":[
         "\u05e7\u05dc\u05e0\u05d3\u05d9\u05d4"
-    ],
-    "name:heb_x_variant":[
-        "Jericho"
     ],
     "name:ita_x_preferred":[
         "Kalandia"
@@ -138,7 +141,7 @@
         }
     ],
     "wof:id":101922041,
-    "wof:lastmodified":1690855946,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qalandiya",
     "wof:parent_id":421200701,
     "wof:placetype":"locality",
